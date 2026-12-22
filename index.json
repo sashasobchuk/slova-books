@@ -6,7 +6,7 @@
     "author": "جبران خليل جبران",
     "genre": "novella",
     "chapters": 11,
-    "chars": 93324,
+    "chars": 91998,
     "file": "json/ar_al-ajniha.json"
   },
   {
@@ -15,8 +15,8 @@
     "title": "دمعة وابتسامة",
     "author": "جبران خليل جبران",
     "genre": "prose poetry",
-    "chapters": 62,
-    "chars": 127658,
+    "chapters": 57,
+    "chars": 119300,
     "file": "json/ar_dam-a-wa-ibtisama.json"
   },
   {
@@ -26,7 +26,7 @@
     "author": "ابن طفيل",
     "genre": "philosophical novel",
     "chapters": 1,
-    "chars": 97421,
+    "chars": 97340,
     "file": "json/ar_hayy-ibn-yaqzan.json"
   },
   {
@@ -36,7 +36,7 @@
     "author": "Franz Kafka",
     "genre": "short story",
     "chapters": 1,
-    "chars": 25952,
+    "chars": 24908,
     "file": "json/de_das-urteil.json"
   },
   {
@@ -45,8 +45,8 @@
     "title": "Der Sandmann",
     "author": "E. T. A. Hoffmann",
     "genre": "gothic tale",
-    "chapters": 3,
-    "chars": 80443,
+    "chapters": 2,
+    "chars": 79385,
     "file": "json/de_der-sandmann.json"
   },
   {
@@ -55,8 +55,8 @@
     "title": "Die Verwandlung",
     "author": "Franz Kafka",
     "genre": "novella",
-    "chapters": 4,
-    "chars": 121608,
+    "chapters": 3,
+    "chars": 121014,
     "file": "json/de_die-verwandlung.json"
   },
   {
@@ -65,8 +65,8 @@
     "title": "Alice's Adventures in Wonderland",
     "author": "Lewis Carroll",
     "genre": "fantasy",
-    "chapters": 13,
-    "chars": 144076,
+    "chapters": 12,
+    "chars": 142663,
     "file": "json/en_alice.json"
   },
   {
@@ -76,7 +76,7 @@
     "author": "Herman Melville",
     "genre": "short story",
     "chapters": 1,
-    "chars": 81835,
+    "chars": 81699,
     "file": "json/en_bartleby.json"
   },
   {
@@ -85,8 +85,8 @@
     "title": "The Canterville Ghost",
     "author": "Oscar Wilde",
     "genre": "comic ghost story",
-    "chapters": 8,
-    "chars": 65614,
+    "chapters": 7,
+    "chars": 63174,
     "file": "json/en_canterville-ghost.json"
   },
   {
@@ -96,7 +96,7 @@
     "author": "Charles Dickens",
     "genre": "novella",
     "chapters": 7,
-    "chars": 158099,
+    "chars": 158013,
     "file": "json/en_christmas-carol.json"
   },
   {
@@ -105,8 +105,8 @@
     "title": "The Importance of Being Earnest",
     "author": "Oscar Wilde",
     "genre": "comedy play",
-    "chapters": 4,
-    "chars": 116753,
+    "chapters": 3,
+    "chars": 116309,
     "file": "json/en_earnest.json"
   },
   {
@@ -116,7 +116,7 @@
     "author": "Robert Louis Stevenson",
     "genre": "gothic novella",
     "chapters": 12,
-    "chars": 138136,
+    "chars": 138116,
     "file": "json/en_jekyll-hyde.json"
   },
   {
@@ -126,7 +126,7 @@
     "author": "Jonathan Swift",
     "genre": "satirical essay",
     "chapters": 1,
-    "chars": 19495,
+    "chars": 19292,
     "file": "json/en_modest-proposal.json"
   },
   {
@@ -136,7 +136,7 @@
     "author": "Edgar Allan Poe",
     "genre": "poem",
     "chapters": 1,
-    "chars": 7118,
+    "chars": 6232,
     "file": "json/en_raven.json"
   },
   {
@@ -145,8 +145,8 @@
     "title": "Romeo and Juliet",
     "author": "William Shakespeare",
     "genre": "tragedy play",
-    "chapters": 30,
-    "chars": 141333,
+    "chapters": 26,
+    "chars": 140030,
     "file": "json/en_romeo-juliet.json"
   },
   {
@@ -156,7 +156,7 @@
     "author": "Charlotte Perkins Gilman",
     "genre": "gothic short story",
     "chapters": 1,
-    "chars": 31497,
+    "chars": 31445,
     "file": "json/en_yellow-wallpaper.json"
   },
   {
@@ -166,7 +166,7 @@
     "author": "Anónimo",
     "genre": "picaresque novella",
     "chapters": 8,
-    "chars": 106210,
+    "chars": 106206,
     "file": "json/es_lazarillo.json"
   },
   {
@@ -176,7 +176,7 @@
     "author": "Gustavo Adolfo Bécquer",
     "genre": "poetry",
     "chapters": 76,
-    "chars": 23183,
+    "chars": 40118,
     "file": "json/es_rimas.json"
   },
   {
@@ -186,7 +186,7 @@
     "author": "Miguel de Cervantes",
     "genre": "exemplary novella",
     "chapters": 1,
-    "chars": 76110,
+    "chars": 75705,
     "file": "json/es_rinconete.json"
   },
   {
@@ -195,8 +195,8 @@
     "title": "Candide ou l'Optimisme",
     "author": "Voltaire",
     "genre": "philosophical tale",
-    "chapters": 33,
-    "chars": 199927,
+    "chapters": 31,
+    "chars": 188219,
     "file": "json/fr_candide.json"
   },
   {
@@ -206,7 +206,7 @@
     "author": "Guy de Maupassant",
     "genre": "fantastic tale",
     "chapters": 1,
-    "chars": 52654,
+    "chars": 52333,
     "file": "json/fr_le-horla.json"
   },
   {
@@ -216,7 +216,7 @@
     "author": "Gustave Flaubert",
     "genre": "short story",
     "chapters": 5,
-    "chars": 68228,
+    "chars": 68171,
     "file": "json/fr_un-coeur-simple.json"
   },
   {
@@ -226,7 +226,7 @@
     "author": "Niccolò Machiavelli",
     "genre": "political treatise",
     "chapters": 27,
-    "chars": 185829,
+    "chars": 164182,
     "file": "json/it_il-principe.json"
   },
   {
@@ -235,8 +235,8 @@
     "title": "Le avventure di Pinocchio",
     "author": "Carlo Collodi",
     "genre": "children's novel",
-    "chapters": 37,
-    "chars": 255141,
+    "chapters": 36,
+    "chars": 240619,
     "file": "json/it_pinocchio.json"
   },
   {
@@ -245,8 +245,8 @@
     "title": "Vita Nuova",
     "author": "Dante Alighieri",
     "genre": "poetry and prose",
-    "chapters": 10,
-    "chars": 137119,
+    "chapters": 5,
+    "chars": 130710,
     "file": "json/it_vita-nuova.json"
   },
   {
@@ -286,7 +286,7 @@
     "author": "김유정",
     "genre": "short story",
     "chapters": 1,
-    "chars": 7336,
+    "chars": 6982,
     "file": "json/ko_dongbaek-kkot.json"
   },
   {
@@ -295,8 +295,8 @@
     "title": "진달래꽃",
     "author": "김소월",
     "genre": "poetry",
-    "chapters": 37,
-    "chars": 19081,
+    "chapters": 127,
+    "chars": 24786,
     "file": "json/ko_jindallaekkot.json"
   },
   {
@@ -305,8 +305,8 @@
     "title": "메밀꽃 필 무렵",
     "author": "이효석",
     "genre": "short story",
-    "chapters": 2,
-    "chars": 8695,
+    "chapters": 1,
+    "chars": 8318,
     "file": "json/ko_memil-kkot.json"
   },
   {
@@ -316,7 +316,7 @@
     "author": "Gil Vicente",
     "genre": "morality play",
     "chapters": 10,
-    "chars": 32125,
+    "chars": 26024,
     "file": "json/pt_auto-da-barca.json"
   },
   {
@@ -326,7 +326,7 @@
     "author": "Fernando Pessoa",
     "genre": "poetry",
     "chapters": 45,
-    "chars": 29974,
+    "chars": 20091,
     "file": "json/pt_mensagem.json"
   },
   {
@@ -336,7 +336,7 @@
     "author": "Machado de Assis",
     "genre": "satirical novella",
     "chapters": 13,
-    "chars": 103384,
+    "chars": 98780,
     "file": "json/pt_o-alienista.json"
   },
   {
@@ -345,8 +345,8 @@
     "title": "道德經",
     "author": "老子",
     "genre": "philosophy",
-    "chapters": 86,
-    "chars": 32025,
+    "chapters": 85,
+    "chars": 31574,
     "file": "json/zh_dao-de-jing.json"
   },
   {
@@ -355,8 +355,8 @@
     "title": "狂人日記",
     "author": "魯迅",
     "genre": "short story",
-    "chapters": 13,
-    "chars": 5620,
+    "chapters": 14,
+    "chars": 4930,
     "file": "json/zh_kuangren-riji.json"
   },
   {
@@ -366,7 +366,7 @@
     "author": "孫武",
     "genre": "military treatise",
     "chapters": 14,
-    "chars": 10327,
+    "chars": 10317,
     "file": "json/zh_sunzi.json"
   }
 ]
